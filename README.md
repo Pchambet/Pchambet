@@ -9,7 +9,7 @@ I'm a data scientist who works on the business side too: I build forecasting, pr
 
 **Now**
 
-Consultant to **Groupe Etam** (Etam, Undiz, Maison 123), October to December 2026. On site with the Data & AI team, I run the demand-forecasting and promotional-pricing models behind year-end markdowns and winter sales. I scoped and priced the 57-day, €28,500 engagement; it was accepted seven days after I met the group's Director of Data & AI.
+Consultant to **Groupe Etam** (Etam, Undiz, Maison 123). On site with the Data & AI team, I run the demand-forecasting and promotional-pricing models behind year-end markdowns and winter sales. I scoped and priced the 57-day, €28,500 engagement; it was accepted seven days after I met the group's Director of Data & AI.
 
 **Previously**
 
@@ -20,4 +20,4 @@ Engineer from Télécom SudParis, with a double degree in data science from Tél
 
 Methods I use: probabilistic forecasting (quantile gradient boosting, conformal intervals), Monte Carlo simulation, linear programming and model predictive control, in Python and SQL. The pinned case studies below each answer one business question and say so when the simple baseline wins.
 
-Moving to New York in January 2027 for a solutions, forward-deployed or business-development engineering role. [pierrechambet@gmail.com](mailto:pierrechambet@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pierre-chambet/)
+[pierrechambet@gmail.com](mailto:pierrechambet@gmail.com) · [LinkedIn](https://www.linkedin.com/in/pierre-chambet/)
